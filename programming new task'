@@ -1,0 +1,172 @@
+#     age = int(user_input)
+
+#     if age < 18:
+#         print("You are  minor.")
+#     elif 18 <= age <= 60:
+#         print("You are an adult.")
+#     else:
+#         print("You are  senior citizen.")
+
+# while True:
+#     vehicle = input("Enter vehicle name: ").lower()
+    
+#     if vehicle == "bus":
+#         print("finally the wait is over")
+#         break
+#     else:
+#         print("waiting")
+
+# while True:
+#     fruit =input("enter fruit name :").lower()
+#     if fruit =="apple":
+#         print("you got it")
+#         break
+#     else:
+#         print("try again and continue ")
+
+# while True:
+#     password =input("enter a password: ").lower()
+#     if password =="open sesame":
+#         print("ACESS GRANTED!")
+#         break
+#     else:
+#         print("wrong password,try again")
+              
+
+# ratings = ['4+', '9+', '12+', '17+', '4+', '12+', '4+', '9+', '17+', '12+', '4+', '17+']
+
+
+# content_ratings = {}
+
+
+# for rating in ratings:
+#     if rating in content_ratings:
+#         content_ratings[rating] += 1
+#     else:
+#         content_ratings[rating] = 1
+
+
+# print(content_ratings)
+
+
+# import random
+
+# number = random.randint(1, 10)
+# attempts = 0
+
+# while True:
+#     guess = int(input("Guess the number (1-10): "))
+#     attempts += 1
+
+#     if guess < number:
+#         print("Guess higher!")
+#     elif guess > number:
+#         print("Guess lower!")
+#     else:
+#         print(f"Congratulations! You guessed the number {number} in {attempts} attempts.")
+#         break
+
+# attempts = 0
+
+# while attempts < 3:
+#     username = input("Enter username: ")
+#     password = input("Enter password: ")
+
+#     if username == "admin" and password == "1234":
+#         print("Login successful")
+#         break
+#     else:
+#         print("Invalid credentials, try again.")
+#         attempts += 1
+
+# if attempts == 3:
+#     print("Too many failed attempts.")
+
+
+# import random
+
+# while True:
+#     a = random.randint(1, 30)
+#     b = random.randint(1, 30)
+
+#     ans = input("What is " + str(a) + " x " + str(b) + "? (type exit to stop): ")
+
+#     if ans == "exit":
+#         print("Quiz ended")
+#         break
+
+#     if int(ans) == a * b:
+#         print("Correct!")
+#     else:
+#         print("Incorrect, try again.")
+
+# while True:
+#     n = input("Enter number (exit to stop): ")
+
+#     if n == "exit":
+#         break
+
+#     n = int(n)
+#     count = 0
+
+#     for i in range(1, n + 1):
+#         if n % i == 0:
+#             count += 1
+
+#     if count == 2:
+#         print("The number is prime.")
+#     else:
+#         print("The number is not prime.")
+
+
+# secret = "python"
+
+# while True:
+#     guess = input("Guess the word (type quit to stop): ")
+
+#     if guess == "quit":
+#         print("Game ended")
+#         break
+
+#     if guess == secret:
+#         print("Congratulations, you guessed the word!")
+#         break
+#     else:
+#         print("Incorrect, try again")
+
+# count = 0
+
+# while True:
+#     name = input("Enter a name: ")
+
+#     if name == "good luck":
+#         count += 1
+
+#         if count == 3:
+#             print("You typed good luck three times.")
+#             break
+#         else:
+#             print("You typed the same word", count, "times.")
+
+
+# current_floor = 1
+
+# while True:
+#     try:
+#         floor = int(input("Enter destination floor (0 to exit): "))
+
+#         if floor == 0:
+#             print("Goodbye!")
+#             break
+
+#         if floor > current_floor:
+#             print("Going up")
+#         elif floor < current_floor:
+#             print("Going down")
+#         else:
+#             print("You are already on this floor")
+
+#         current_floor = floor
+
+#     except ValueError:
+#         print("Please enter a valid number")
